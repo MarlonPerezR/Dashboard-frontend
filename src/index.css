@@ -1,0 +1,23 @@
+
+body {
+  margin: 0;
+  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Asegura que el contenido principal ocupe el espacio correcto */
+#content-wrapper {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#wrapper {
+  display: flex;
+}
+
+#content {
+  flex: 1;
+}
