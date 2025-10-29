@@ -191,7 +191,7 @@ export const Profile = () => {
       }
     } catch (error) {
       console.error("Error al cambiar contraseña:", error);
-      toast.error("⚠️ Error de conexión al servidor");
+      toast.error("⚠️ Error de conexión al server");
     } finally {
       setLoading(false);
     }
